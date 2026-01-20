@@ -1,0 +1,8 @@
+
+{
+  "name": "Aura Interior Ghana",
+  "description": "A premium interior furnishings and home décor website for Aura Interior Ghana, featuring an elegant design and an AI-powered interior styling assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
